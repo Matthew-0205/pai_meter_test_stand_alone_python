@@ -1,0 +1,25 @@
+Percentage of MsgIDs with 'nan': 0.19%
+
+Top 10 MsgIDs by 'nan' count:
+ MsgID  nan_count  total_values  has_nan
+0x0109        147           147     True
+0x010a         74           147     True
+0x0001          0           147    False
+0x02c6          0           147    False
+0x02cc          0           147    False
+0x02cb          0           147    False
+0x02ca          0           147    False
+0x02c9          0           147    False
+0x02c8          0           147    False
+0x02c7          0           147    False
+
+Top 10 meter IDs by total 'nan' (aggregated across dataset):
+meter_id  meter_nan_count  meter_total_values  percent_nan
+  meter1               98               52234     0.187617
+  meter2               74               52234     0.141670
+  meter3               49               52234     0.093809
+
+Saved files:
+ - Per-MsgID summary: msgid_nan_analysis.csv
+ - Per-MsgID per-meter detail: msgid_meter_nan_detail.csv
+ - Meter aggregate stats: meter_aggregate_nan.csv

@@ -1,0 +1,30 @@
+=== Overall Summary ===
+Total unique MsgIDs (rows): 2305
+Total 'nan' points (summed across meters): 103
+Rows (MsgIDs) with at least one 'nan': 13
+Percentage of MsgIDs with 'nan': 0.56%
+
+Top 10 MsgIDs by 'nan' count:
+ MsgID  nan_count  total_values  has_nan
+0x0145          9           196     True
+0x0895          9           196     True
+0x0092          9           196     True
+0x07cd          9           196     True
+0x03a0          9           196     True
+0x006c          9           196     True
+0x0554          9           196     True
+0x053c          8           196     True
+0x0776          8           196     True
+0x046a          8           196     True
+
+Top 10 meter IDs by total 'nan' (aggregated across dataset):
+meter_id  meter_nan_count  meter_total_values  percent_nan
+  meter4               60              112945     0.053123
+  meter3               33              112945     0.029218
+  meter1                9              112945     0.007968
+  meter2                1              112945     0.000885
+
+Saved files:
+ - Per-MsgID summary: msgid_nan_analysis.csv
+ - Per-MsgID per-meter detail: msgid_meter_nan_detail.csv
+ - Meter aggregate stats: meter_aggregate_nan.csv
